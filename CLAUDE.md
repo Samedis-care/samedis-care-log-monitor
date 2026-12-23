@@ -1,3 +1,3 @@
 # samedis-care-log-monitor
 
-Before starting substantive work, read OPERATING_MANUAL.md in this directory — it defines the working method for this project.
+See `README.md` for what the tool does and how to build, configure and run it.
